@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a fully-featured E-commerce web application built using Spring Boot, Spring MVC, Thymeleaf, and MySQL. The project covers core backend and frontend development concepts, including user authentication, product management, shopping cart, order handling, and admin dashboard. It is suitable for both learning and resume-building.[3][1]
+This is a fully-featured E-commerce web application built using Spring Boot, Spring MVC, Thymeleaf, and MySQL. The project covers core backend and frontend development concepts, including user authentication, product management, shopping cart, order handling, and admin dashboard. It is suitable for both learning and resume-building
 
 ## Features
 
@@ -13,7 +13,7 @@ This is a fully-featured E-commerce web application built using Spring Boot, Spr
 - Order Placement and History
 - Payment Integration (example: Stripe or placeholder)
 - Admin Dashboard for user, product, and order management
-- Complaint Submission & Resolution[2][1][3]
+- Complaint Submission & Resolution
 
 ## Tech Stack
 
